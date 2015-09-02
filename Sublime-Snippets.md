@@ -28,3 +28,6 @@ Adds some helpful snippets for Sublime Text.  See [the sublime documentation](ht
 `msft:jquery-validation` [jQuery Validation](http://jqueryvalidation.org/) + Additional Methods + Localization.
 
 `msft:knockout` Knockout.js
+
+### Other
+`cdn:bs` Twitter Bootstrap
